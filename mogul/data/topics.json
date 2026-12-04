@@ -95,7 +95,10 @@
   },
   {
     "title": "Independently owned electrical contractors in Fort Lauderdale, FL (license checked)",
-    "status": "queued"
+    "status": "rejected",
+    "reasons": [
+      "only 4 records (< 5)"
+    ]
   },
   {
     "title": "Independently owned roofing contractors in Naples, FL (DBPR verified)",
