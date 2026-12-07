@@ -102,7 +102,11 @@
   },
   {
     "title": "Independently owned roofing contractors in Naples, FL (DBPR verified)",
-    "status": "queued"
+    "status": "rejected",
+    "reasons": [
+      "only 0 records (< 5)",
+      "body is 275 words (< 350)"
+    ]
   },
   {
     "title": "Independently owned HVAC companies in Gainesville, FL with current licenses",
