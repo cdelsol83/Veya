@@ -110,10 +110,50 @@
   },
   {
     "title": "Independently owned HVAC companies in Gainesville, FL with current licenses",
-    "status": "queued"
+    "status": "published"
   },
   {
     "title": "Independently owned plumbers in West Palm Beach, FL (license checked)",
+    "status": "queued"
+  },
+  {
+    "title": "Independently owned plumbers in Miami, FL (license checked)",
+    "status": "queued"
+  },
+  {
+    "title": "Independently owned electricians in Tampa, FL with active state licenses",
+    "status": "queued"
+  },
+  {
+    "title": "Independently owned HVAC contractors in St. Petersburg, FL (license verified)",
+    "status": "queued"
+  },
+  {
+    "title": "Independently owned roofers in Orlando, FL (Florida license checked)",
+    "status": "queued"
+  },
+  {
+    "title": "Independently owned pool & spa contractors in Jacksonville, FL (license checked)",
+    "status": "queued"
+  },
+  {
+    "title": "Independently owned general contractors in Miami, FL (DBPR verified)",
+    "status": "queued"
+  },
+  {
+    "title": "Independently owned plumbers in Fort Lauderdale, FL (license checked)",
+    "status": "queued"
+  },
+  {
+    "title": "Independently owned electricians in Naples, FL with verified Florida licenses",
+    "status": "queued"
+  },
+  {
+    "title": "Independently owned HVAC contractors in Cape Coral, FL (DBPR checked)",
+    "status": "queued"
+  },
+  {
+    "title": "Independently owned roofing contractors in Sarasota, FL (license checked)",
     "status": "queued"
   }
 ]
