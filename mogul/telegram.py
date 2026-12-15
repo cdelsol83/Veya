@@ -27,7 +27,18 @@ def send(text, buttons=None):
     params = {"chat_id": config.TELEGRAM_CHAT_ID, "text": text[:4000], "disable_web_page_preview": "true"}
     if buttons:
         params["reply_markup"] = {"inline_keyboard": [[{"text": t, "callback_data": d} for t, d in buttons]]}
-    call("sendMessage", **params)
+    try:
+        call("sendMessage", **params)
+    except Exception as e:  # a Telegram problem must never lose a finished build
+        print(f"[telegram send failed: {describe(e)}]\n{text}")
+
+
+def describe(e):
+    """Telegram's own reason, e.g. 'Forbidden: bot was blocked by the user'."""
+    try:
+        return f"{e.code} {json.load(e)['description']}"
+    except Exception:
+        return repr(e)
 
 
 def ask_approval(draft):
