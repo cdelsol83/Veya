@@ -1,12 +1,12 @@
 # Paper trading status
 
 Simulated accounts running the strategy on real daily closes. No real money or orders.
-Updated 2026-12-15.
+Updated 2026-12-16.
 
 | Account | Opened | Value | Return | SPY over same period | Worst drop | Days tracked |
 |---|---|---|---|---|---|---|
-| Stocks + crypto | 2026-10-13 | $91,180 | -8.82% | -10.66% | -12.12% | 41 |
-| All markets | 2026-10-13 | $89,232 | -10.77% | -10.65% | -12.52% | 41 |
+| Stocks + crypto | 2026-10-13 | $91,264 | -8.74% | -10.36% | -12.12% | 42 |
+| All markets | 2026-10-13 | $89,245 | -10.75% | -10.36% | -12.52% | 42 |
 
 ## Stocks + crypto: target weights (last rebalance 2026-12)
 
