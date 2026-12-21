@@ -11,9 +11,31 @@
     "status": "new"
   },
   {
+    "name": "Contractor Foreman Affiliate Program",
+    "network": "PartnerStack",
+    "signup_url": "https://contractorforeman.com/affiliates/",
+    "commission": "Tiered: $150 per qualified demo (tiers 1–2) plus 20% / 15% / 10% of net subscription revenue (annual: once; monthly: up to 12 months)",
+    "cookie_days": "unknown",
+    "type": "self_serve",
+    "contact_email": "",
+    "source": "https://contractorforeman.com/affiliates/",
+    "status": "new"
+  },
+  {
     "name": "ERGO NEXT Insurance Affiliate",
     "network": "Impact",
     "signup_url": "https://www.nextinsurance.com/become-a-next-insurance-affiliate/",
+    "commission": "unknown",
+    "cookie_days": "unknown",
+    "type": "self_serve",
+    "contact_email": "jacob.m@next-insurance.com",
+    "source": "https://www.nextinsurance.com/become-a-next-insurance-affiliate/",
+    "status": "new"
+  },
+  {
+    "name": "ERGO NEXT Insurance Affiliate Program",
+    "network": "Impact",
+    "signup_url": "https://app.impact.com/campaign-promo-signup/NEXT-Insurance.brand?execution=e8s1",
     "commission": "unknown",
     "cookie_days": "unknown",
     "type": "self_serve",
@@ -30,6 +52,17 @@
     "type": "self_serve",
     "contact_email": "",
     "source": "https://app.impact.com/campaign-promo-signup/Build-with-Ferguson.brand",
+    "status": "new"
+  },
+  {
+    "name": "Hiscox Small Business Affiliate Program",
+    "network": "CJ",
+    "signup_url": "https://www.hiscox.com/small-business-insurance/hiscox-affiliate-program",
+    "commission": "$25 per completed quote",
+    "cookie_days": "unknown",
+    "type": "self_serve",
+    "contact_email": "",
+    "source": "https://www.hiscox.com/small-business-insurance/hiscox-affiliate-program",
     "status": "new"
   },
   {
@@ -88,6 +121,39 @@
     "status": "new"
   },
   {
+    "name": "Housecall Pro Paid Affiliates",
+    "network": "PartnerStack",
+    "signup_url": "https://dash.partnerstack.com/application?company=housecallpro&group=paidaffiliates",
+    "commission": "Up to $250 per customer based on industry (lead plus enrollment)",
+    "cookie_days": "unknown",
+    "type": "self_serve",
+    "contact_email": "",
+    "source": "https://www.housecallpro.com/paid-affiliates/",
+    "status": "new"
+  },
+  {
+    "name": "Houzz Pro Affiliate Program",
+    "network": "PartnerStack",
+    "signup_url": "https://dash.partnerstack.com/application?company=houzz&gref=page",
+    "commission": "$100 USD per converted customer",
+    "cookie_days": "30",
+    "type": "self_serve",
+    "contact_email": "affiliates@houzz.com",
+    "source": "https://market.partnerstack.com/page/houzz",
+    "status": "new"
+  },
+  {
+    "name": "HVACDirect.com Affiliate Program",
+    "network": "in-house",
+    "signup_url": "https://hvacdirect.com/affiliates-home",
+    "commission": "5% pay-per-sale",
+    "cookie_days": "unknown",
+    "type": "self_serve",
+    "contact_email": "",
+    "source": "https://hvacdirect.com/affiliates-home",
+    "status": "new"
+  },
+  {
     "name": "Jobber",
     "network": "PartnerStack",
     "signup_url": "https://jobber.partnerstack.com/?group=baseaffiliate",
@@ -110,6 +176,17 @@
     "status": "new"
   },
   {
+    "name": "Jobber Affiliate Program",
+    "network": "PartnerStack",
+    "signup_url": "https://jobber.partnerstack.com/?group=baseaffiliate",
+    "commission": "20% of subscription fees collected for the first 12 months",
+    "cookie_days": "90",
+    "type": "self_serve",
+    "contact_email": "",
+    "source": "https://www.getjobber.com/partner-program-terms-conditions/",
+    "status": "new"
+  },
+  {
     "name": "Modernize Affiliate Program",
     "network": "in-house",
     "signup_url": "https://modernize.com/contact?publisher",
@@ -129,6 +206,17 @@
     "type": "self_serve",
     "contact_email": "",
     "source": "https://get.nicejob.com/partners",
+    "status": "new"
+  },
+  {
+    "name": "NiceJob Affiliate Program",
+    "network": "PartnerStack",
+    "signup_url": "https://market.partnerstack.com/page/nicejob",
+    "commission": "15% per successful paid customer (tiered increases possible)",
+    "cookie_days": "90",
+    "type": "self_serve",
+    "contact_email": "",
+    "source": "https://market.partnerstack.com/page/nicejob",
     "status": "new"
   },
   {
@@ -236,6 +324,17 @@
     "signup_url": "https://ui.awin.com/merchant-profile/114100",
     "commission": "40% recurring on SaaS and subscriptions; also stated as $100 per Vetted Pro annual sign-up and $12 per project posted or lead",
     "cookie_days": 90,
+    "type": "self_serve",
+    "contact_email": "",
+    "source": "https://ui.awin.com/merchant-profile/114100",
+    "status": "new"
+  },
+  {
+    "name": "The Builder Market Affiliate Program (US)",
+    "network": "Awin",
+    "signup_url": "https://ui.awin.com/merchant-profile/114100",
+    "commission": "40% recurring on SaaS and subscription referrals",
+    "cookie_days": "unknown",
     "type": "self_serve",
     "contact_email": "",
     "source": "https://ui.awin.com/merchant-profile/114100",
