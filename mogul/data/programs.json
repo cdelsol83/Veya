@@ -187,6 +187,17 @@
     "status": "new"
   },
   {
+    "name": "Jobber Partner / Affiliate Program",
+    "network": "PartnerStack",
+    "signup_url": "https://www.getjobber.com/affiliates",
+    "commission": "20% of subscription fees collected from referred clients for the first 12 months, unless the PartnerStack program dashboard states a different structure",
+    "cookie_days": "unknown",
+    "type": "self_serve",
+    "contact_email": "",
+    "source": "https://www.getjobber.com/partner-program-terms-conditions/",
+    "status": "new"
+  },
+  {
     "name": "Modernize Affiliate Program",
     "network": "in-house",
     "signup_url": "https://modernize.com/contact?publisher",
@@ -275,6 +286,17 @@
     "status": "new"
   },
   {
+    "name": "Service Fusion Referral Program",
+    "network": "in-house (Referral Rock)",
+    "signup_url": "https://partners.servicefusion.com/",
+    "commission": "$500 Tango e-gift card when a referred business becomes a customer (open-to-anyone track stated on the registration page; separate in-account customer track also pays $500)",
+    "cookie_days": "unknown",
+    "type": "self_serve",
+    "contact_email": "",
+    "source": "https://partners.servicefusion.com/",
+    "status": "new"
+  },
+  {
     "name": "ServiceTitan Referral Partner Program",
     "network": "in-house",
     "signup_url": "https://refer.servicetitan.com/welcome",
@@ -294,6 +316,17 @@
     "type": "self_serve",
     "contact_email": "",
     "source": "https://www.shipshape.ai/referrals",
+    "status": "new"
+  },
+  {
+    "name": "Simply Business UK Affiliate Programme",
+    "network": "CJ",
+    "signup_url": "https://www.simplybusiness.co.uk/affiliates/",
+    "commission": "10% commission on sales",
+    "cookie_days": "30",
+    "type": "self_serve",
+    "contact_email": "",
+    "source": "https://www.simplybusiness.co.uk/affiliates/",
     "status": "new"
   },
   {
@@ -371,6 +404,17 @@
     "type": "self_serve",
     "contact_email": "",
     "source": "https://market.partnerstack.com/page/tradify",
+    "status": "new"
+  },
+  {
+    "name": "Workiz Affiliate Partner Program",
+    "network": "in-house",
+    "signup_url": "https://www.workiz.com/partners/join-partner-program/",
+    "commission": "Up to $1,200 per referral; 5 customers stated as $6,000 plus an opportunity for a 30% year-end bonus",
+    "cookie_days": "unknown",
+    "type": "self_serve",
+    "contact_email": "",
+    "source": "https://www.workiz.com/partners/join-partner-program/",
     "status": "new"
   },
   {
