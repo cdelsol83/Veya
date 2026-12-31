@@ -138,7 +138,10 @@
   },
   {
     "title": "Independently owned general contractors in Miami, FL (DBPR verified)",
-    "status": "queued"
+    "status": "rejected",
+    "reasons": [
+      "only 0 records (< 5)"
+    ]
   },
   {
     "title": "Independently owned plumbers in Fort Lauderdale, FL (license checked)",
